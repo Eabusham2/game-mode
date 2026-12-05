@@ -222,6 +222,10 @@ may affect system features until the next reboot. Use **Preview** / **Dry run**
 until you trust your configuration. You are responsible for what you put on your
 blacklist and which mode you arm.
 
+## 📄 License
+
+MIT. See [LICENSE](LICENSE).
+
 ## Search keywords (ignore)
 
 `game-mode`, `gamemode`, `windows`, `win32`, `native-c`, `desktop-utility`,
